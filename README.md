@@ -8,6 +8,7 @@
 <a href="https://github.com/caleb57912/RMM-Homelab"><img src="https://img.shields.io/badge/RMM_Homelab-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/caleb57912/GRC-Homelab"><img src="https://img.shields.io/badge/GRC_Homelab-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/caleb57912/AWS-Migration-Design"><img src="https://img.shields.io/badge/AWS_Migration_Design-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/caleb57912/Coding-Projects"><img src="https://img.shields.io/badge/Coding_Projects-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 
 </div>
 
@@ -47,6 +48,12 @@ flowchart LR
 | Project | What it is | Status |
 |---|---|---|
 | [AWS-Migration-Design](https://github.com/caleb57912/AWS-Migration-Design) | **Design and migrate.** A HIPAA-aligned AWS migration for a fictional 8-clinic healthcare network: multi-AZ architecture, AWS HealthImaging for DICOM, Terraform for the full design, and a live deploy slice that's verified and then torn down | 🚧 Building · Phase 1 |
+
+### 💻 Code
+
+| Project | What it is | Status |
+|---|---|---|
+| [Coding-Projects](https://github.com/caleb57912/Coding-Projects) | **Build the tools.** Python projects grouped by theme, starting with security tooling for recon, log analysis, automation, threat intel and forensics. Each tool starts from a real task in the labs or on the job | 🚧 Building · Getting started |
 
 ---
 
