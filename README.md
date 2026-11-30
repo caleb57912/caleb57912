@@ -4,9 +4,10 @@
 
 **Homelab, security projects, and whatever I'm currently breaking and fixing.**
 
+Security+ · CySA+ · SecurityX · Associate of ISC2
+
 <a href="https://github.com/caleb57912/SOC-Homelab"><img src="https://img.shields.io/badge/SOC_Homelab-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://github.com/caleb57912/RMM-Homelab"><img src="https://img.shields.io/badge/RMM_Homelab-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://github.com/caleb57912/GRC-Homelab"><img src="https://img.shields.io/badge/GRC_Homelab-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/caleb57912/Threat-Triages"><img src="https://img.shields.io/badge/Threat_Triages-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/caleb57912/AWS-Migration-Design"><img src="https://img.shields.io/badge/AWS_Migration_Design-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/caleb57912/Coding-Projects"><img src="https://img.shields.io/badge/Coding_Projects-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 
@@ -31,9 +32,9 @@ I run my home network like a small organization: one program, split into three r
 
 | Project | What it is | Status |
 |---|---|---|
-| [SOC-Homelab](https://github.com/caleb57912/SOC-Homelab) | **Detect and respond.** A Security Operations Center segment defending my home network: Splunk, Sysmon, Pi-hole, Wazuh, Zeek, Suricata, MISP, TheHive, Shuffle, Velociraptor | 🚧 Building · Phase 3 |
-| [RMM-Homelab](https://github.com/caleb57912/RMM-Homelab) | **Manage and automate.** Self-hosted RMM for inventory, patching, scripting and remote access, run the way an MSP runs a client | 📐 Planned |
-| [GRC-Homelab](https://github.com/caleb57912/GRC-Homelab) | **Govern.** Policies, a CIS Controls v8 assessment backed by real evidence, a risk register and compliance reporting | 📐 Planned |
+| [SOC-Homelab](https://github.com/caleb57912/SOC-Homelab) | **Detect and respond.** A Security Operations Center segment defending my home network: Splunk, Sysmon, Pi-hole, Wazuh, Zeek, Suricata, MISP, TheHive, Shuffle, Velociraptor | 🚧 Phase 4 · Use cases |
+| RMM-Homelab | **Manage and automate.** Self-hosted RMM for inventory, patching, scripting and remote access, run the way an MSP runs a client | 📐 Planned · not public yet |
+| GRC-Homelab | **Govern.** Policies, a CIS Controls v8 assessment backed by real evidence, a risk register and compliance reporting | 📐 Planned · not public yet |
 
 ```mermaid
 flowchart LR
@@ -43,11 +44,17 @@ flowchart LR
     SOC -->|benchmark scores, logging coverage| GRC
 ```
 
+### 🚨 Real-world triage
+
+| Project | What it is | Status |
+|---|---|---|
+| [Threat-Triages](https://github.com/caleb57912/Threat-Triages) | **Investigate and decide.** Sanitized write-ups of real EDR and email alerts: SentinelOne, Microsoft 365 header analysis, true and false positives, remediation through RMM, and accepted risk | ✅ 9 cases |
+
 ### ☁️ Cloud
 
 | Project | What it is | Status |
 |---|---|---|
-| [AWS-Migration-Design](https://github.com/caleb57912/AWS-Migration-Design) | **Design and migrate.** A HIPAA-aligned AWS migration for a fictional 8-clinic healthcare network: multi-AZ architecture, AWS HealthImaging for DICOM, Terraform for the full design, and a live deploy slice that's verified and then torn down | 🚧 Building · Phase 1 |
+| [AWS-Migration-Design](https://github.com/caleb57912/AWS-Migration-Design) | **Design and migrate.** A HIPAA-aligned AWS migration for a fictional 8-clinic healthcare network: multi-AZ architecture, AWS HealthImaging for DICOM, Terraform for the full design, and a live deploy slice that was failure-tested and then torn down | ✅ Deployed · Phase 5 |
 
 ### 💻 Code
 
@@ -59,10 +66,9 @@ flowchart LR
 
 ## 🔧 Currently working on
 
-- Getting every log source into Splunk: firewall, switch, hypervisor, DNS and endpoint telemetry are in
-- Endpoint onboarding as a single script: Sysmon, audit policy and a Splunk forwarder managed by a deployment server
+- SOC use-case loop: each detection built from raw logs, thresholds set from history, tested, and worked as a TheHive case (first one done: failed Proxmox logins)
+- Presenting the AWS migration: slide deck and recorded briefing, after a Terraform slice was deployed, failure-tested and destroyed
 - Planning the management VLAN that the RMM and GRC platforms will run on
-- Designing an AWS migration for a healthcare clinic network, with a reason recorded for every architecture decision
 
 ---
 
@@ -76,16 +82,20 @@ flowchart LR
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**Up next:**
 ![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square)
 ![Suricata](https://img.shields.io/badge/Suricata-EF3B2D?style=flat-square)
 ![Zeek](https://img.shields.io/badge/Zeek-2B5797?style=flat-square)
 ![MISP](https://img.shields.io/badge/MISP-1F4E79?style=flat-square)
+![TheHive](https://img.shields.io/badge/TheHive-F2A900?style=flat-square)
+![Shuffle](https://img.shields.io/badge/Shuffle_SOAR-FF8544?style=flat-square)
+![Velociraptor](https://img.shields.io/badge/Velociraptor-3A3A3A?style=flat-square)
+![SentinelOne](https://img.shields.io/badge/SentinelOne-6B2FBA?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+
+**Up next:**
 ![Tactical RMM](https://img.shields.io/badge/Tactical_RMM-1F6FEB?style=flat-square)
 ![CISO Assistant](https://img.shields.io/badge/CISO_Assistant-6E40C9?style=flat-square)
 ![CIS Controls v8](https://img.shields.io/badge/CIS_Controls_v8-2EA043?style=flat-square)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat-square)
 ![AWS CDK](https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square)
