@@ -10,6 +10,7 @@ Security+ · CySA+ · SecurityX · Associate of ISC2
 <a href="https://github.com/caleb57912/Threat-Triages"><img src="https://img.shields.io/badge/Threat_Triages-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/caleb57912/AWS-Migration-Design"><img src="https://img.shields.io/badge/AWS_Migration_Design-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/caleb57912/Coding-Projects"><img src="https://img.shields.io/badge/Coding_Projects-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/caleb57912/pentest-framework"><img src="https://img.shields.io/badge/Pentest_Framework-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 
 </div>
 
@@ -49,6 +50,12 @@ flowchart LR
 | Project | What it is | Status |
 |---|---|---|
 | [Threat-Triages](https://github.com/caleb57912/Threat-Triages) | **Investigate and decide.** Sanitized write-ups of real EDR and email alerts: SentinelOne, Microsoft 365 header analysis, true and false positives, remediation through RMM, and accepted risk | ✅ 9 cases |
+
+### 🎯 Offensive security
+
+| Project | What it is | Status |
+|---|---|---|
+| [pentest-framework](https://github.com/caleb57912/pentest-framework) | **Test and document.** A personal penetration-testing documentation framework (Obsidian vault): phase-by-phase runbooks (external, internal/AD, web, privesc, reporting), an engagement toolkit, and a library of ports, findings and tools. Built from PJPT/PNPT/CPTS/OSCP methodology — methodology only, no client data | 🔒 Private · methodology vault |
 
 ### ☁️ Cloud
 
