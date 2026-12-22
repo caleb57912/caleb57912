@@ -10,6 +10,7 @@ Security+ · CySA+ · SecurityX · Associate of ISC2
 <a href="https://github.com/caleb57912/Threat-Triages"><img src="https://img.shields.io/badge/Threat_Triages-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/caleb57912/AWS-Migration-Design"><img src="https://img.shields.io/badge/AWS_Migration_Design-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/caleb57912/Coding-Projects"><img src="https://img.shields.io/badge/Coding_Projects-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/caleb57912/AI-Tools"><img src="https://img.shields.io/badge/AI_Tools-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/caleb57912/pentest-framework"><img src="https://img.shields.io/badge/Pentest_Framework-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 
 </div>
@@ -68,6 +69,12 @@ flowchart LR
 | Project | What it is | Status |
 |---|---|---|
 | [Coding-Projects](https://github.com/caleb57912/Coding-Projects) | **Build the tools.** Python projects grouped by theme, starting with security tooling for recon, log analysis, automation, threat intel and forensics. Each tool starts from a real task in the labs or on the job | 🚧 Building · Getting started |
+
+### 🤖 AI tools
+
+| Project | What it is | Status |
+|---|---|---|
+| [AI-Tools](https://github.com/caleb57912/AI-Tools) | **Make it easy.** Free tools I built with AI that anyone can use, starting with the Password Cleanup Tool: combines browser password exports, removes duplicates, and flags reused or compromised passwords, all offline | ✅ 1 tool |
 
 ---
 
