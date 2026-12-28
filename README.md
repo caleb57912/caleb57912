@@ -25,9 +25,9 @@ Security+ · CySA+ · SecurityX · Associate of ISC2
 
 | Area | What the work shows |
 |---|---|
-| 🔍 **Detect and respond** | Splunk detections built from raw logs, tuned on history, tagged to MITRE ATT&CK and worked as cases |
+| 🔍 **Detect and respond** | Eight SOC systems on a live network, and a Splunk detection built from raw logs, tuned on history, mapped to MITRE ATT&CK and worked as a case |
 | 🚨 **Triage** | True and false positive calls on SentinelOne, Microsoft 365 and Entra ID alerts, with the evidence behind each |
-| ☁️ **Cloud security** | HIPAA-aligned AWS architecture with isolated data tiers, encryption and centralized inspection |
+| ☁️ **Cloud security** | A HIPAA-aligned AWS design, with its private tiers, encryption, WAF and failover tested in a live slice |
 | 🎯 **Offensive security** | A penetration-testing methodology covering external, internal/AD, web, privilege escalation and reporting |
 | 🧭 **Governance** | A CIS Controls v8 assessment and risk register, planned for the home lab |
 
