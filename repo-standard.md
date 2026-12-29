@@ -16,8 +16,8 @@ Every repo's main `README.md` uses these parts, in this order. Leave out a part 
 |---|---|---|
 | 1 | **Header** | Centered: one emoji and the title, one bold sentence, then the badges |
 | 2 | **Start here** | A quote block with one link to the best first page, and one or two lines on what is there |
-| 3 | `## 🎯 What it does` | Bullets that open with a bold phrase |
-| 4 | **Sections for this repo** | Its main content, such as `🔎 Cases` or `🧪 Test results`. Use `📸 Screenshots`, `🏗️ Architecture` or `🏗️ How it works` for those subjects |
+| 3 | `## 🎯 What it does` | Bullets that open with a bold phrase. A short intro or table can go with them |
+| 4 | **Sections for this repo** | Its main content, such as `🔎 Cases` or `🧪 Test results`. Use `📸` for screenshots and `🏗️` for architecture or how it works. The words can fit the repo |
 | 5 | `## 🚀 Quick start` | Commands in code blocks, and where to run them |
 | 6 | `## 🔒 Security notes` | What is safe, what is sanitized, and the known limits |
 | 7 | `## 🧰 Tech stack` | A `Tool` and `Purpose` table |
@@ -83,7 +83,8 @@ The profile README is the exception. It keeps the header, Start here, Tech stack
 
 - Three or four badges, from shields.io, in the `for-the-badge` style: **Status** first, then the main tech, then **Focus**.
 - Status color: green `2EA043` for working or done, amber `F2A900` for in progress or planning.
-- Status words in tables: `✅ Done`, `🚧 In progress`, `🔜 Planned`, `📐 Designed` (on paper, not built).
+- Alt text gives the label and the value, such as `Status: active`.
+- Status emoji in tables: `✅` done or live, `🚧` in progress, `🎯` next up, `🔜` planned, `📐` designed or being planned but not built, `🔒` private. The words after it can be more exact, such as `✅ 14 cases`.
 - A status says what is really built today. The badge, the tables and the profile README agree.
 
 ## 3. Other pages
@@ -99,7 +100,7 @@ The profile README is the exception. It keeps the header, Start here, Tech stack
 - Folders and files use `lowercase-with-dashes`. Number them only when the order matters, such as `01-first-step.md`. Existing names stay as they are.
 - Link with relative Markdown links inside a repo, never `[[wikilinks]]`. Every link opens something.
 - Link text says where it goes. Never "click here" or a bare address.
-- Tables use `|---|` separators and two to four columns. A cell holds a phrase, not a paragraph.
+- Tables have two to five columns. A cell holds a phrase, not a paragraph.
 - Code blocks name their language, such as `bash` or `powershell`.
 
 ## 5. Images
@@ -111,15 +112,16 @@ The profile README is the exception. It keeps the header, Start here, Tech stack
 
 ## 6. Voice and privacy
 
-- Write as "I", in plain words and short sentences. Explain a term or acronym the first time it appears.
+- Write as "I" when telling what I did, and speak to "you" in instructions. Use plain words and short sentences.
+- Main READMEs explain a term or acronym the first time it appears, unless it is a product name or common in security, such as EDR or DNS. Deeper pages can assume more.
 - Use past tense for what was done and present tense for what works now.
 - Say only what the repo proves. Planned work is labeled as planned.
 - No em dashes. Use a period, comma or colon.
-- Replace private values with `<REDACTED>` in evidence, or a placeholder such as `<IP>` in steps. Nothing names a client, employer, person or internal address.
+- Replace private values with `<REDACTED>` in evidence, or a placeholder such as `<IP>` in steps. Nothing names a client, employer or internal address, or a person other than me. Impersonated brands and product names are fine.
 
 ## 7. Related work
 
-Describe each repo with the same words everywhere. To reword one, change it here first. Leave out the repo you are in. Don't link to a private repo.
+Describe each repo with the same words everywhere. To reword one, change it here first. Leave out the repo you are in. A repo that isn't public is named without a link and marked "not public yet" or "private".
 
 | Repo | Focus |
 |---|---|
@@ -132,5 +134,5 @@ Describe each repo with the same words everywhere. To reword one, change it here
 ## 8. What the reviewer leaves alone
 
 - Taste. If this page has no rule for it and a reader wouldn't be confused, it isn't a finding.
-- Existing pages that a pull request doesn't touch. The reviewer may list a few as ideas.
+- Text that a pull request doesn't touch, unless the change makes it wrong or leaves two places disagreeing.
 - Whether the technical content is right, beyond pages that contradict each other.
