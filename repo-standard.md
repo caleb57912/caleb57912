@@ -39,7 +39,7 @@ The profile README is the exception. It keeps the header, Start here, Tech stack
 **One sentence: what this is and why it matters.**
 
 ![Status: active](https://img.shields.io/badge/Status-Active-2EA043?style=for-the-badge)
-![Main tech: Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Language: Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Focus: detection](https://img.shields.io/badge/Focus-Detection-0A7E8C?style=for-the-badge)
 
 </div>
@@ -50,6 +50,10 @@ The profile README is the exception. It keeps the header, Start here, Tech stack
 > What the reader finds there.
 
 ## 🎯 What it does
+
+## 🔎 Main content of this repo
+
+## 🚀 Quick start
 
 ## 🔒 Security notes
 
